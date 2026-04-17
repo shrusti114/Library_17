@@ -1,0 +1,24 @@
+  [
+  {
+    "id": 1,
+    "username": "Rahul Patel",
+    "phone": "9876543210",
+    "email": "rahul@gmail.com",
+    "password": "12345",
+    "membership": "Silver",
+    "bookName": "Harry Potter",
+    "bookType": "Fiction",
+    "plan": "Monthly"
+  },
+  {
+    "id": 2,
+    "username": "Shraddha",
+    "phone": "4352678957",
+    "email": "shraddha@gmail.com",
+    "password": "abc123",
+    "membership": "Gold",
+    "bookName": "Science Basics",
+    "bookType": "Educational",
+    "plan": "Yearly"
+  }
+]
